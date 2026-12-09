@@ -22,7 +22,7 @@ void main(){
         soma= soma+tempo;
         tempo= Integer.parseInt(IO.readln("Informe o tempo de espera: "));
     }
-    if(tempo==0)
+    if(tempo<0)
         IO.println("Tempo não válido. ");
     else {
         float media= (float) soma/contador;
